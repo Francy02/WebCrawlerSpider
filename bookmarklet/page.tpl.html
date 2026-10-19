@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spider · bookmarklet</title>
+<style>
+  :root{color-scheme:dark;--bg:#0b0a14;--fg:#e8e6ff;--mut:#9b97c4;--cy:#00e5ff;--vi:#a855f7;--pk:#ff40a0}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1200px 600px at 70% -10%,#1d1440 0,transparent 60%),var(--bg);color:var(--fg);font:17px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
+  main{max-width:760px;margin:0 auto;padding:56px 20px 120px}
+  h1{font-size:clamp(34px,6vw,54px);line-height:1.05;margin:0 0 10px;background:linear-gradient(90deg,var(--cy),var(--vi),var(--pk));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{color:var(--mut);font-size:19px;margin:0 0 30px}
+  .card{border:1px solid #2c2650;background:rgba(30,24,64,.45);border-radius:16px;padding:22px;margin:22px 0}
+  .drag{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:700;font-size:18px;color:#fff;text-decoration:none;background:linear-gradient(90deg,#00b8d4,#a855f7,#ff40a0);box-shadow:0 0 30px rgba(168,85,247,.5);cursor:grab}
+  button{font:inherit;font-weight:600;color:var(--fg);background:#241d4d;border:1px solid #3a3175;border-radius:999px;padding:10px 18px;cursor:pointer}
+  button:hover{border-color:var(--vi)}
+  ol{padding-left:20px;margin:10px 0}li{margin:6px 0}
+  a{color:var(--cy)}code{background:#1a1538;padding:1px 6px;border-radius:6px;color:#d9c8ff}
+  .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:16px}
+  .muted{color:var(--mut);font-size:15px}
+  h2{margin:38px 0 6px;font-size:24px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Spider</h1>
+  <p class="lead" data-it="Un ragno al neon che cammina sul DOM di qualsiasi pagina: afferra link e parole, li deforma, tesse fili tra di loro e diventa sempre più caotico."
+     data-en="A neon spider that walks the DOM of any page: it grabs links and words, bends them, spins threads between them and gets more chaotic over time.">
+    Un ragno al neon che cammina sul DOM di qualsiasi pagina.</p>
+
+  <div class="card">
+    <strong data-it="1 · Installa" data-en="1 · Install">1 · Installa</strong>
+    <p class="muted" data-it="Trascina questo pulsante nella barra dei preferiti (Ctrl+Shift+B per mostrarla)." data-en="Drag this button onto your bookmarks bar (Ctrl+Shift+B to show it).">Trascina questo pulsante nella barra dei preferiti.</p>
+    <div class="row">
+      <a class="drag" id="bm" href="{{BOOKMARKLET}}">🕷 Spider</a>
+      <button id="copy" data-it="Copia il codice" data-en="Copy the code">Copia il codice</button>
+      <button id="try" data-it="Prova qui, subito" data-en="Try it right here">Prova qui, subito</button>
+    </div>
+    <p class="muted" data-it="Poi apri una pagina qualsiasi (meglio Wikipedia in modalità scura) e clicca il preferito. Cliccalo di nuovo, premi Esc o la × per richiamare il ragno: tutto torna com'era."
+       data-en="Then open any page (Wikipedia in dark mode looks great) and click the bookmark. Click again, press Esc or × to recall the spider: everything goes back as it was.">…</p>
+  </div>
+
+  <div class="card">
+    <strong data-it="Se non puoi trascinare" data-en="If you can't drag">Se non puoi trascinare</strong>
+    <ol>
+      <li data-it="Crea un nuovo preferito (anche da mobile) con nome «Spider»." data-en="Create a new bookmark (mobile works too) named “Spider”.">…</li>
+      <li data-it="Premi «Copia il codice» e incollalo nel campo URL del preferito." data-en="Press “Copy the code” and paste it into the bookmark's URL field.">…</li>
+      <li data-it="Su Chrome Android: scrivi «Spider» nella barra degli indirizzi e scegli il preferito." data-en="On Chrome Android: type “Spider” in the address bar and pick the bookmark.">…</li>
+    </ol>
+  </div>
+
+  <h2 data-it="Comandi" data-en="Controls">Comandi</h2>
+  <p class="muted" data-it="Muovi il mouse: il ragno ti insegue. <b>P</b> pausa · <b>F</b> camera automatica · <b>+ / −</b> caos · <b>Esc</b> esci. Il caos sale da solo col tempo."
+     data-en="Move the mouse: the spider chases it. <b>P</b> pause · <b>F</b> auto camera · <b>+ / −</b> chaos · <b>Esc</b> quit. Chaos rises on its own over time.">…</p>
+  <p class="muted" data-it="Alcuni siti (es. GitHub, molte banche) bloccano i bookmarklet con la loro Content-Security-Policy: lì non parte."
+     data-en="Some sites (e.g. GitHub, many banks) block bookmarklets with their Content-Security-Policy: it won't start there.">…</p>
+
+  <h2 data-it="Terreno di prova" data-en="Playground">Terreno di prova</h2>
+  <p>I ragni (<a href="#araneae">Araneae</a>) sono <strong>artropodi</strong> con otto zampe, <em>cheliceri</em> con ghiandole del veleno e <a href="#filiere">filiere</a> che producono la seta. Sono il <b>settimo</b> ordine per diversità tra gli organismi viventi, con oltre <code>52000</code> specie descritte.</p>
+  <p>La seta del ragno è <a href="#seta">più resistente dell'acciaio</a> a parità di peso. Le <a href="#orb">tele a raggiera</a> sono costruite in meno di un'ora, e molte specie le ricostruiscono ogni notte. Altre, come i <a href="#salticidi">salticidi</a>, non tessono per catturare ma cacciano a vista.</p>
+  <p>Letture: <cite>The Biology of Spiders</cite>, ISBN <code>978-0-19-509594-4</code>; <cite>Spider Silk</cite>, ISBN <code>978-3-319-17595-7</code>; <cite>Spiders of the World</cite>, ISBN <code>978-0-8014-1951-5</code>. Vedi anche <a href="#bibliografia">bibliografia</a>, <a href="#note">note</a> e <a href="#collegamenti">collegamenti esterni</a>.</p>
+  <p>Il ragno si sposta tra i collegamenti, afferra le <strong>parole</strong>, i <em>numeri</em> come <code>1758</code> o <code>2024</code> e le <a href="#voci">voci</a> degli elenchi, e lascia dietro di sé una ragnatela luminosa che svanisce piano piano.</p>
+  <p>Nulla di ciò che tocca viene rovinato: quando richiami il ragno, ogni elemento torna esattamente com'era, anche il codice HTML sottostante.</p>
+</main>
+<script>
+  const IT = /^it/i.test(navigator.language || '');
+  document.documentElement.lang = IT ? 'it' : 'en';
+  for (const el of document.querySelectorAll('[data-it]')) el.innerHTML = el.dataset[IT ? 'it' : 'en'];
+  const bm = document.getElementById('bm');
+  document.getElementById('try').onclick = () => { location.href = bm.href; };
+  document.getElementById('copy').onclick = async (e) => {
+    try { await navigator.clipboard.writeText(bm.href); e.target.textContent = IT ? 'Copiato ✓' : 'Copied ✓'; }
+    catch (err) { prompt(IT ? 'Copia questo codice:' : 'Copy this code:', bm.href); }
+  };
+</script>
+</body>
+</html>
