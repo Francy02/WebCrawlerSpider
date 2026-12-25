@@ -20,7 +20,7 @@
 and words with its legs, weaves a web between them and sometimes tears one away. It
 starts from a bookmark: nothing to install, no network, no account.
 
-**[Get the spider](https://francy02.github.io/web-crawler-spider/)**
+**[Get the spider](https://francy02.github.io/WebCrawlerSpider/)**
 
 ## Screenshots
 
@@ -47,7 +47,7 @@ starts from a bookmark: nothing to install, no network, no account.
 
 ## Start it
 
-1. Open the [install page](https://francy02.github.io/web-crawler-spider/).
+1. Open the [install page](https://francy02.github.io/WebCrawlerSpider/).
 2. Drag the **🕷 Spider** button to the bookmarks bar.
 3. Open any page, better if dark, such as Wikipedia, and click the bookmark.
 

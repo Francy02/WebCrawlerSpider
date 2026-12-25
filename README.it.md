@@ -20,7 +20,7 @@
 e parole con le zampe, ci tesse sopra una ragnatela e ogni tanto ne strappa via una. Si
 avvia da un preferito: niente da installare, niente rete, niente account.
 
-**[Prendi il ragno](https://francy02.github.io/web-crawler-spider/)**
+**[Prendi il ragno](https://francy02.github.io/WebCrawlerSpider/)**
 
 ## Immagini
 
@@ -46,7 +46,7 @@ avvia da un preferito: niente da installare, niente rete, niente account.
 
 ## Come si avvia
 
-1. Apri la [pagina di installazione](https://francy02.github.io/web-crawler-spider/).
+1. Apri la [pagina di installazione](https://francy02.github.io/WebCrawlerSpider/).
 2. Trascina il pulsante **🕷 Spider** nella barra dei preferiti.
 3. Apri una pagina qualsiasi, meglio se scura, come Wikipedia, e clicca il preferito.
 
