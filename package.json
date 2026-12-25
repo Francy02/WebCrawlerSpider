@@ -2,6 +2,7 @@
   "name": "web-crawler-spider",
   "version": "0.2.0",
   "private": true,
+  "license": "GPL-3.0-only",
   "description": "Bookmarklet: a neon procedural spider that walks the DOM of any page.",
   "scripts": {
     "build": "node tools/build-bookmarklet.mjs",
