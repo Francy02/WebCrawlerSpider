@@ -16,6 +16,11 @@
   <a href="#per-chi-sviluppa">Sviluppo</a>
 </p>
 
+<p align="center">
+  <a href="https://dsc.gg/chillinroom"><img src="https://img.shields.io/badge/Discord-Chillin%27%20Room-5865F2" alt="Discord: Chillin' Room"></a>
+  <a href="https://ko-fi.com/francy02"><img src="https://img.shields.io/badge/Sostienimi%20su%20Ko--fi-72a4f2" alt="Sostienimi su Ko-fi"></a>
+</p>
+
 **Web Crawler Spider è un ragno al neon che cammina su qualsiasi pagina web.** Afferra link
 e parole con le zampe, ci tesse sopra una ragnatela e ogni tanto ne strappa via una. Si
 avvia da un preferito: niente da installare, niente rete, niente account.
@@ -128,6 +133,12 @@ non ci siano errori e che la pagina sia identica, byte per byte, quando il ragno
 Con `WIKI=1` prova anche Wikipedia. Imposta `CHROME_PATH` se Chrome non è nel solito posto.
 Le schermate finiscono in `tests/out/`.
 </details>
+
+## Comunità e sostegno
+
+- **[Chillin' Room](https://dsc.gg/chillinroom)** è il mio server Discord: passa a salutare.
+- Il ragno è gratis. Se ti piace, puoi [sostenermi su Ko-fi](https://ko-fi.com/francy02): non sblocca niente, ma
+  aiuta.
 
 ## Riconoscimenti
 

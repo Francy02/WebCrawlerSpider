@@ -16,6 +16,11 @@
   <a href="#for-developers">Developers</a>
 </p>
 
+<p align="center">
+  <a href="https://dsc.gg/chillinroom"><img src="https://img.shields.io/badge/Discord-Chillin%27%20Room-5865F2" alt="Discord: Chillin' Room"></a>
+  <a href="https://ko-fi.com/francy02"><img src="https://img.shields.io/badge/Support%20me%20on%20Ko--fi-72a4f2" alt="Support me on Ko-fi"></a>
+</p>
+
 **Web Crawler Spider is a neon spider that walks on any web page.** It grabs links
 and words with its legs, weaves a web between them and sometimes tears one away. It
 starts from a bookmark: nothing to install, no network, no account.
@@ -128,6 +133,12 @@ no errors, and that the page is identical, byte for byte, once the spider is gon
 `WIKI=1` also tries Wikipedia. Set `CHROME_PATH` if Chrome is not in the usual place. The
 screenshots go to `tests/out/`.
 </details>
+
+## Community and support
+
+- **[Chillin' Room](https://dsc.gg/chillinroom)** is my Discord server: come and say hello.
+- The spider is free. If you like it, you can [support me on Ko-fi](https://ko-fi.com/francy02): it unlocks nothing,
+  but it helps.
 
 ## Credits
 
